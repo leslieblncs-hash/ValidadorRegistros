@@ -1,4 +1,4 @@
-# Validador de Registros de Estudiantes
+# Validador de Registros
 
 ## Descripción
 Programa desarrollado en Java para registrar y validar información de estudiantes mediante tipos de datos, clases, objetos y arreglos.
