@@ -1,13 +1,33 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
+public class Main {
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+    public static void main(String[] args) {
+
+        ValidadorRegistros sistema = new ValidadorRegistros(5);
+
+        System.out.println("SISTEMA VALIDADOR DE REGISTROS");
+        System.out.println("==============================");
+
+        RegistroEstudiante estudiante1 =
+                new RegistroEstudiante(101, "Carlos", 20, 9.5, true, 'A');
+
+        RegistroEstudiante estudiante2 =
+                new RegistroEstudiante(102, "Leslie", 19, 8.7, true, 'B');
+
+        RegistroEstudiante estudiante3 =
+                new RegistroEstudiante(103, "Jorge", 17, 7.5, false, 'C');
+
+        RegistroEstudiante estudiante4 =
+                new RegistroEstudiante(104, "Efren", 18, 11.0, true, 'A');
+
+        RegistroEstudiante estudiante5 =
+                new RegistroEstudiante(105, "Ivan", 22, 9.0, true, 'D');
+
+        sistema.agregarRegistro(estudiante1);
+        sistema.agregarRegistro(estudiante2);
+        sistema.agregarRegistro(estudiante3);
+        sistema.agregarRegistro(estudiante4);
+        sistema.agregarRegistro(estudiante5);
+
+        sistema.mostrarRegistros();
+    }
 }
